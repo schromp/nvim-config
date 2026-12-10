@@ -5,7 +5,7 @@ opt = vim.opt
 vim.cmd("set nofixendofline")
 
 -- line numbers
-opt.relativenumber = false
+opt.relativenumber = true
 opt.number = true --shows line number of current line
 
 -- tabs

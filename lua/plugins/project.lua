@@ -1,6 +1,7 @@
 vim.pack.add({
   'https://github.com/ibhagwan/fzf-lua',
-  'https://github.com/DrKJeff16/project.nvim',
+  -- Pinned: 683b1e9 creates the history file with mode tonumber('644') (decimal, not octal).
+  { src = 'https://github.com/DrKJeff16/project.nvim', version = 'e01e77eedb0a3a6fad730c41d5c09053dd697523' },
 })
 
 require('project').setup({

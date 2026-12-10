@@ -7,12 +7,16 @@ vim.lsp.enable({
 	"qmlls",
 	"salt_ls",
 	"clangd",
-  "ts_ls",
-  "rust_analyzer",
-  "jdtls",
-  "copilot",
-  "tinymist",
-  "nushell",
+	"tsc",
+	"ts_ls",
+	"rust_analyzer",
+	"jdtls",
+	"copilot",
+	"tinymist",
+	"nushell",
+	"gleam",
+	"biome",
+	"svelte",
 })
 
 vim.diagnostic.config({

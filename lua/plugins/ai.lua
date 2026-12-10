@@ -2,7 +2,7 @@ vim.pack.add({"https://github.com/zbirenbaum/copilot.lua"})
 
 require("copilot").setup({
   suggestion = {
-    auto_trigger = true,
+    auto_trigger = false,
     keymap = {
       -- accept_word = "<M-l>",
       -- accept_line = "<M-S-l>",
@@ -18,22 +18,22 @@ vim.keymap.set("i", "<C-l>", function () require("copilot.suggestion").accept() 
 
 vim.pack.add({"https://github.com/folke/sidekick.nvim"})
 
-require("sidekick").setup({
-  cli = {
-    tools = {
-      cursor = {
-        cmd = {"cursor-agent"}
-      }
-    }
-  }
-})
-
-
-vim.keymap.set("n", "<TAB>", function ()
-  if not (require("sidekick").nes_jump_or_apply()) then
-    return "<Tab>"
-  end
-end , { desc = "Goto/Apply Next Edit Suggestion" })
+-- require("sidekick").setup({
+--   cli = {
+--     tools = {
+--       cursor = {
+--         cmd = {"cursor-agent"}
+--       }
+--     }
+--   }
+-- })
+--
+--
+-- vim.keymap.set("n", "<TAB>", function ()
+--   if not (require("sidekick").nes_jump_or_apply()) then
+--     return "<Tab>"
+--   end
+-- end , { desc = "Goto/Apply Next Edit Suggestion" })
 
 -- vim.keymap.set("n", "<leader>ac", function () require('sidekick.cli').toggle() end, { desc = "Code Companion Code Action" })
 
